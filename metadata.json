@@ -1,0 +1,6 @@
+{
+  "name": "DocuPix",
+  "description": "Offline All-in-One PDF, Image, Passport Photo & Document Toolkit",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
